@@ -1,7 +1,7 @@
 <h1 align="center">🛒 Kalkulator Diskon Belanja</h1>
 
 <p align="center">
-  Tugas Pertemuan 6 - 8 &nbsp;•&nbsp; PABW
+  Tugas 2 (Pertemuan 6 - 8) &nbsp;•&nbsp; PABW
 </p>
 
 <p align="center">
@@ -82,7 +82,7 @@ $totalBayar = $totalBelanja - $diskon;
 ## 📂 Isi Folder
 
 ```
-Tugas Pertemuan 6 - 8/
+Tugas 2/
 ├── README.md
 ├── diskon.php
 └── tampilan.jpg
