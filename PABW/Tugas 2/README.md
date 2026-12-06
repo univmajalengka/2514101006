@@ -1,7 +1,7 @@
 <h1 align="center">🛒 Kalkulator Diskon Belanja</h1>
 
 <p align="center">
-  Tugas 2 (Pertemuan 6 - 8) &nbsp;•&nbsp; PABW
+  Tugas 2 &nbsp;•&nbsp; PABW
 </p>
 
 <p align="center">
@@ -73,10 +73,10 @@ $totalBayar = $totalBelanja - $diskon;
 ## 🚀 Cara Menjalankan
 
 1. Buka XAMPP, nyalain **Apache**
-2. Taruh `diskon.php` di folder `htdocs`, contohnya `htdocs/tugas_per6_8/`
+2. Taruh `diskon.php` di folder `htdocs`, contohnya `htdocs/tugas2/`
 3. Buka browser, ketik:
    ```
-   http://localhost/tugas_per6_8/diskon.php
+   http://localhost/tugas2/diskon.php
    ```
 
 ## 📂 Isi Folder
